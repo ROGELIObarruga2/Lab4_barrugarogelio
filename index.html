@@ -1,0 +1,139 @@
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GROUP 5 PROFILE PAGE</title>
+
+<meta name="viewport" content="width=device"
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<section id="home">
+
+<a
+
+66
+
+href="https://www.facebook.com/joshbarruga.catacutan
+
+target="_blank">
+
+<img src="image.jpeg"
+
+alt="Description" width="250">
+
+</a>
+
+<h3>ROGELIO C.BARRUGA ll</h3>
+
+<p>BSIT 1A </p>
+
+</section>
+
+<section id="about">
+
+<h2>ABOUT MY SELF</h2
+
+<p>
+
+IM ROGELIO YOU CAN CALL ME JOSH IM 19
+
+YEARS OLD IM FROM BSIT-1A I am a creative thinker with a strong interest in design and coding. I love turning ideas into reality through technology and I pay close attention to details. I am a slight fast learner who is not afraid to try new methods, and I always strive to create work that is both functional and visually appealing
+
+</p>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form id="contactForm">
+<br>
+
+<input type="text" id="name"
+
+placeholder="Your Name" required>
+
+</br>
+
+<br>
+
+<input type="email" id="email"
+
+placeholder="Your Email" required>
+
+</br>
+
+<br>
+
+<textarea id="message"
+
+placeholder="Your Message" rows="5" required>
+
+</textarea>
+
+</br>
+
+<br>
+
+<button type="submit">Send
+
+Message</button>
+
+</br>
+
+</form>
+
+</section>
+
+</div>
+
+<script>
+
+66
+
+document.getElementById('contactForm').addEventList
+
+ener('submit', function(e) {
+
+e.preventDefault();
+
+const name =
+
+document.getElementById('name').value;
+
+const email =
+
+document.getElementById('email').value;
+
+const message =
+
+document.getElementById('message').value;
+
+if(name === || email ===
+
+message === '') {
+
+alert('Please fill in all fields');
+
+return;
+
+}
+
+alert('Message sent successfully!');
+this.reset( ) ;
+});
+</script>
+</body>
+</html>
